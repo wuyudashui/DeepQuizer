@@ -1,4 +1,4 @@
-# Java课堂AI测试系统
+# DeepQuizer
 
 一个基于 **Java Swing** + **DeepSeek API** 的课堂AI出题与答题桌面应用。
 
